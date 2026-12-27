@@ -14,6 +14,7 @@ This page holds only finished files. Every version keeps its own folder; entries
 | FF-005 | 0.2.16 | 2026-12-27 | Referees with fouls, advantage, yellow and red cards, bans, free kicks, penalties in play and stoppage time, with a setting to turn them off; penalties without a target, placed or with power, fast and slow dives; the kick-off has to be passed; five changes in three stoppages; always a second keeper on the bench; best and fastest eleven; a cup has its own pitch | Asked for by the owner | `update.txt` now offers 0.2.16 to the game. Settings, league and cup are kept; saved matches of older versions do not play back. Way back: the file in `v0.2.15` |
 | FF-006 | 0.2.17 | 2026-12-27 | Bigger squads: 22 men for every club, 40 for NORTHSPUR in an exhibition, 219 new men in place of the youth players; passes and through balls go faster the longer the button is held; fewer goals from outside the box; pulling back lifts a shot higher; passes and through balls stray in the red zone of the bar; the time line after the match is smaller, the scorers bigger; at a free kick the wall stands side by side and stops the ball, and the taker can always be seen by the side that defends; the ball comes off a body at any height up to the head; pulling back lifts a free kick over the wall and it dips under the bar; every pass and cross tested on the buttons, R2 with Circle or Square works while sprinting, L1 and R2 may come a moment late, taps are easier, early crosses from deep reach a man; in practice the keeper kicks a saved ball out to the half-way line and a goal gives a new kick-off; the keeper stays in front of his line at long balls; nobody but the keeper in the box at a goal kick; setting for game speed, OFF or 10, 20, 30% faster men; two more referees; the card above the head of the referee from every side | Asked for by the owner | `update.txt` now offers 0.2.17 to the game. Settings, league and cup are kept; v0.2.16 does not read a league saved by this version, so a copy from before is kept as `career.txt.before-v0.2.17`. Saved matches of older versions do not play back. Way back: the file in `v0.2.16` |
 | FF-007 | 0.2.18 | 2026-12-27 | Offside, with a switch in the settings (on at first), also with the referees off; free kick where he played the ball; the line and the place of the man are shown; a line for offsides on the result page; the ring under the man a pass would go to turns red while he is offside | Asked for by the owner | With the switch off a match is played exactly as in 0.2.17. Leagues, cups and settings go on; older recordings do not play back. The way back is the file in `v0.2.17` |
+| FF-008 | 0.2.19 | 2026-12-27 | All menus in a 16-bit look; third pitch MUD, in the settings and for the cup, on which the ball is held the more the slower it gets and hardly bounces; RANDOM in the cup draws from three pitches; the notice of the stoppage time comes once, at 85, and not again at 90; at a kick-off the other side stays outside the centre circle and everybody is in their own half | Asked for by the owner | Apart from the kick-off a match on grass and astro turf is played as in 0.2.18. Leagues, cups and settings go on; 0.2.18 cannot read a cup with mud; older recordings do not play back. The way back is the file in `v0.2.18` |
 
 ## FF-001 tests
 
@@ -48,4 +49,14 @@ This page holds only finished files. Every version keeps its own folder; entries
 - 24 whole matches watched by a second referee in the test: 34 offsides, none wrong, none missed.
 - With offside off, 80 matches the same as in 0.2.17 to the last step.
 - All tests of the version before again, the main ones also with checks for memory errors, and the update from 0.2.17.
+- Not yet done: a run on a real Windows PC (it was tried in Wine).
+
+## FF-008 tests
+
+- The ball in the mud on its own, and 36 whole matches in the mud on the three levels.
+- 710 kick-offs: nobody of the other side in the circle, everybody in their own half.
+- Before the change to the kick-off, 60 matches on grass and astro turf were the same as in 0.2.18 to the last step.
+- The notice of the stoppage time in all the matches in the mud: once, at 85.
+- Every page looked at in the new look.
+- All tests of the version before again, the main ones also with checks for memory errors, and the update from 0.2.18.
 - Not yet done: a run on a real Windows PC (it was tried in Wine).
