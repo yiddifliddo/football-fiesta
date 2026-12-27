@@ -10,6 +10,12 @@ By Dan Lee, a personal project.
 
 Exhibition for one or two players, a league of two divisions with transfers and contracts, and a practice mode.
 
+## Inspired by Kick and Run
+
+The game play is inspired by **Kick and Run**, the classic arcade football game, just applied to a different format and layout:
+the pitch is seen from above, there are 11 against 11, and around the matches there are leagues, transfers, tactics and a practice mode.
+Football Fiesta is a new game written from scratch. It is a tribute, not a copy, and has no connection with the makers of Kick and Run.
+
 ## Get it
 
 Newest version: **v0.2.14** (27 December 2026)

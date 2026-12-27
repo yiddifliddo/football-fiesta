@@ -8,6 +8,7 @@ This page holds only finished files. Every version keeps its own folder; entries
 | ID | Version | Date | Change | Reason | Risk and way back |
 |---|---|---|---|---|---|
 | FF-001 | 0.2.14 | 2026-12-27 | First version published here: `Football Fiesta.sh` for Batocera and `Football Fiesta.exe` for Windows. Exhibition for one or two players, league, practice, page of referees, updates from inside the game | One place from which the game can update itself | The game changes only its own file, only when UPDATE is chosen, and only after size and SHA-256 are right. Batocera keeps the file before as `system/football-test/before-update.sh`. Way back: the file of an earlier version from its folder |
+| FF-002 | 0.2.14 | 2026-12-27 | The page now says that Kick and Run is the inspiration for the game play, applied to a different format and layout | Asked for by the owner | Text only. No game file has changed, so the version stays 0.2.14 |
 
 ## FF-001 tests
 
