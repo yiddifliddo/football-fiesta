@@ -17,6 +17,7 @@ This page holds only finished files. Every version keeps its own folder; entries
 | FF-008 | 0.2.19 | 2026-12-27 | All menus in a 16-bit look; third pitch MUD, in the settings and for the cup, on which the ball is held the more the slower it gets and hardly bounces; RANDOM in the cup draws from three pitches; the notice of the stoppage time comes once, at 85, and not again at 90; at a kick-off the other side stays outside the centre circle and everybody is in their own half | Asked for by the owner | Apart from the kick-off a match on grass and astro turf is played as in 0.2.18. Leagues, cups and settings go on; 0.2.18 cannot read a cup with mud; older recordings do not play back. The way back is the file in `v0.2.18` |
 | FF-009 | 0.2.20 | 2026-12-27 | Goalkeepers on NORMAL judge shots better, come out sooner one against one and go sooner for loose balls; outside the box they only kick; advertising boards with joke companies round the pitch and behind the goal at penalties | Asked for by the owner | NORMAL has fewer goals; EASY and HARD are unchanged. The companies on the boards do not exist. Leagues, cups and settings go on; older recordings do not play back. The way back is the file in `v0.2.19` |
 | FF-010 | 0.2.21 | 2026-12-27 | A free kick near the goal that is lifted over the wall goes in about three times in ten, for a person and for the computer; one that is not lifted still hardly ever | Asked for by the owner | Apart from free kicks at goal a match is played as in 0.2.20. Leagues, cups and settings go on; older recordings do not play back. The way back is the file in `v0.2.20` |
+| FF-011 | 0.2.22 | 2026-12-27 | CONTROLS page: the box ALSO lines up with the others and has fewer words; the buttons of the league and cup pages as wide as the boxes; two sentences shorter | Asked for by the owner | Only menu pages are changed; a match is played as in 0.2.21. Leagues, cups and settings go on; older recordings do not play back. The way back is the file in `v0.2.21` |
 
 ## FF-001 tests
 
@@ -77,3 +78,10 @@ This page holds only finished files. Every version keeps its own folder; entries
 - 40 whole matches compared with 0.2.20.
 - All tests of the version before again, and the update from 0.2.20 on Batocera. Checks for memory errors for free kicks and goalkeepers.
 - Not finished when this was put in: a whole match in Wine and the longer checks for memory errors. Not yet done: a run on a real Windows PC.
+
+## FF-011 tests
+
+- The changed pages were looked at, and the other menu pages.
+- All tests of the version before again, and the update from 0.2.21 on Batocera and in Wine.
+- The checks that were not finished for 0.2.21 (FF-010) are finished without a fault: a whole match in Wine and the longer checks for memory errors.
+- Not yet done: a run on a real Windows PC.
