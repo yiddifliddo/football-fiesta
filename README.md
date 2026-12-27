@@ -4,7 +4,7 @@
 
 ![Football Fiesta](picture.png)
 
-Kick n Run was a sleeper-hit soccer game back in 1986 for Taito. Here the gameplay is back but remixed into a new format. The players run and feel the same, the gameplay has the Kick n Run feel, but it's presented in a retro gaming package with a top-down view, built for gamepads on Windows and Batocera. Refs are on the way.
+Kick n Run was a sleeper-hit soccer game back in 1986 for Taito. Here the gameplay is back but remixed into a new format. The players run and feel the same, the gameplay has the Kick n Run feel, but it's presented in a retro gaming package with a top-down view, built for gamepads on Windows and Batocera. It has cup competitions, league formats plus 2 player exhibition. Refs are on the way.
 
 11 against 11, for **Batocera** and **Windows**. One file, nothing to install, no ROM needed.
 
