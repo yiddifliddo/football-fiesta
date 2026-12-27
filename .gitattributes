@@ -1,0 +1,4 @@
+*.exe binary
+*.sh -text
+*.png binary
+update.txt text eol=lf
