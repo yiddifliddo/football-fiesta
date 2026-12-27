@@ -4,26 +4,28 @@
 
 ![Football Fiesta](picture.png)
 
-A football game seen from above, 11 against 11, for **Batocera** and **Windows**. One file, nothing to install, no ROM needed.
+Kick n Run was a sleeper-hit soccer game back in 1986 for Taito. Here the gameplay is back but remixed into a new format. The players run and feel the same, the gameplay has the Kick n Run feel, but it's presented in a retro gaming package with a top-down view, built for gamepads on Windows and Batocera. Refs are on the way.
+
+11 against 11, for **Batocera** and **Windows**. One file, nothing to install, no ROM needed.
 
 By Dan Lee, a personal project.
 
-Exhibition for one or two players, a league of two divisions with transfers and contracts, and a practice mode.
+Exhibition for one or two players, the **Jolly Rimac Cup** for one or two players, a league of two divisions with transfers and contracts, and a practice mode.
 
 ## Inspired by Kick and Run
 
 The game play is inspired by **Kick and Run**, the classic arcade football game, just applied to a different format and layout:
-the pitch is seen from above, there are 11 against 11, and around the matches there are leagues, transfers, tactics and a practice mode.
+the pitch is seen from above, there are 11 against 11, and around the matches there are a cup, leagues, transfers, tactics and a practice mode.
 Football Fiesta is a new game written from scratch. It is a tribute, not a copy, and has no connection with the makers of Kick and Run.
 
 ## Get it
 
-Newest version: **v0.2.14** (27 December 2026)
+Newest version: **v0.2.15** (27 December 2026)
 
 | For | File |
 |---|---|
-| Batocera 44, 64-bit PC | [Football Fiesta.sh](v0.2.14/Football%20Fiesta.sh?raw=true) |
-| Windows 10 and 11, 64-bit | [Football Fiesta.exe](v0.2.14/Football%20Fiesta.exe?raw=true) |
+| Batocera 44, 64-bit PC | [Football Fiesta.sh](v0.2.15/Football%20Fiesta.sh?raw=true) |
+| Windows 10 and 11, 64-bit | [Football Fiesta.exe](v0.2.15/Football%20Fiesta.exe?raw=true) |
 
 **Batocera**
 
@@ -35,7 +37,7 @@ Newest version: **v0.2.14** (27 December 2026)
 
 1. Put `Football Fiesta.exe` into a folder of your own and start it.
 2. The first time Windows may say "Windows protected your PC", because the file is not signed: **More info**, then **Run anyway**.
-   To be sure you have the right file, compare its SHA-256 with `v0.2.14/SHA256SUMS`.
+   To be sure you have the right file, compare its SHA-256 with `v0.2.15/SHA256SUMS`.
 
 ## Buttons (by their place on the controller)
 
@@ -55,7 +57,16 @@ CONTROLS on the title page shows all of them.
 
 - **Leave the game:** on Batocera Hotkey + Start; on Windows Alt + F4 or Select + Start. **F11** on Windows: window or full screen.
 - **Controllers** are found when you switch them on. If the buttons of an older one are mixed up on Windows, set it to its Xbox mode.
-- **Two players:** EXHIBITION, AGAINST: PLAYER 2. Each picks his team and tactics with his own controller. One of them can use the keyboard.
+- **Two players:** EXHIBITION, AGAINST: PLAYER 2, or the Jolly Rimac Cup. Each picks his team and tactics with his own controller. One of them can use the keyboard.
+
+## The Jolly Rimac Cup
+
+Sixteen clubs, knock-out, one or two players. Two players can only meet in the final. Tiredness can stay from match to match, also for the
+computer's clubs: hardly any on EASY, some on NORMAL, a lot on HARD, so rest your men. A draw goes straight to penalties, seen from behind the taker:
+
+- **You shoot:** the stick moves the mark in the goal; hold the left button for power and let go.
+- **You are in goal:** hold the stick where you want to dive, as the ball is struck.
+- **Two players:** the one who shoots holds the stick where the ball shall go. Nothing is shown, because the other one is looking.
 
 ## Updates
 
@@ -75,11 +86,12 @@ Every version stays in its own folder. What changed is in [CHANGE-CONTROL.md](CH
 
 | Version | Date | |
 |---|---|---|
+| v0.2.15 | 27 December 2026 | Jolly Rimac Cup, penalties, champions, the ball in the net, new result page |
 | v0.2.14 | 27 December 2026 | First version here: Batocera and Windows, updates from inside the game |
 
 ## Not in it yet
 
-A cup, referees on the pitch, fouls, cards, free kicks, penalties, offside.
+Referees on the pitch, fouls, cards, free kicks, penalties during a match, offside.
 
 ## Names and licences
 
