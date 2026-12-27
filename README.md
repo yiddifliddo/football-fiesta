@@ -4,7 +4,7 @@
 
 ![Football Fiesta](picture.png)
 
-Kick n Run was a sleeper-hit soccer game back in 1986 for Taito. Here the gameplay is back but remixed into a new format. The players run and feel the same, the gameplay has the Kick n Run feel, but it's presented in a retro gaming package with a top-down view, built for gamepads on Windows and Batocera. It has cup competitions, league formats plus 2 player exhibition. Refs are on the way.
+Kick n Run was a sleeper-hit soccer game back in 1986 for Taito. Here the gameplay is back but remixed into a new format. The players run and feel the same, the gameplay has the Kick n Run feel, but it's presented in a retro gaming package with a top-down view, built for gamepads on Windows and Batocera. It has cup competitions, league formats plus 2 player exhibition. And now the refs are here: some are strict, others are blind.
 
 11 against 11, for **Batocera** and **Windows**. One file, nothing to install, no ROM needed.
 
@@ -20,12 +20,12 @@ Football Fiesta is a new game written from scratch. It is a tribute, not a copy,
 
 ## Get it
 
-Newest version: **v0.2.15** (27 December 2026)
+Newest version: **v0.2.16** (27 December 2026)
 
 | For | File |
 |---|---|
-| Batocera 44, 64-bit PC | [Football Fiesta.sh](v0.2.15/Football%20Fiesta.sh?raw=true) |
-| Windows 10 and 11, 64-bit | [Football Fiesta.exe](v0.2.15/Football%20Fiesta.exe?raw=true) |
+| Batocera 44, 64-bit PC | [Football Fiesta.sh](v0.2.16/Football%20Fiesta.sh?raw=true) |
+| Windows 10 and 11, 64-bit | [Football Fiesta.exe](v0.2.16/Football%20Fiesta.exe?raw=true) |
 
 **Batocera**
 
@@ -37,7 +37,7 @@ Newest version: **v0.2.15** (27 December 2026)
 
 1. Put `Football Fiesta.exe` into a folder of your own and start it.
 2. The first time Windows may say "Windows protected your PC", because the file is not signed: **More info**, then **Run anyway**.
-   To be sure you have the right file, compare its SHA-256 with `v0.2.15/SHA256SUMS`.
+   To be sure you have the right file, compare its SHA-256 with `v0.2.16/SHA256SUMS`.
 
 ## Buttons (by their place on the controller)
 
@@ -64,9 +64,19 @@ CONTROLS on the title page shows all of them.
 Sixteen clubs, knock-out, one or two players. Two players can only meet in the final. Tiredness can stay from match to match, also for the
 computer's clubs: hardly any on EASY, some on NORMAL, a lot on HARD, so rest your men. A draw goes straight to penalties, seen from behind the taker:
 
-- **You shoot:** the stick moves the mark in the goal; hold the left button for power and let go.
-- **You are in goal:** hold the stick where you want to dive, as the ball is struck.
-- **Two players:** the one who shoots holds the stick where the ball shall go. Nothing is shown, because the other one is looking.
+- **You shoot:** hold the stick where the ball shall go. Hold the left button for a placed shot or the right one for power, and let go. No target is shown: you have to judge it.
+- **You are in goal:** hold the stick where you want to dive. Right button: a fast dive. Left button: a slow one, with surer hands.
+
+## The referees
+
+One of 24 referees runs every match and is named before the kick-off. Some are strict, others are blind. **SETTINGS > Referees: OFF** and there are no fouls.
+
+- A slide from behind is far more often a foul. Advantage is played.
+- Yellow and red cards. Who is sent off misses the next match in the league or the cup.
+- Free kicks work like corners: move the target, then press.
+- A foul in the box is a penalty, seen from behind the taker.
+- Every time the referee stops the match, 20 seconds are added at the end. From the 85th minute it is shown.
+- Five changes in three stoppages; half time does not count.
 
 ## Updates
 
@@ -86,12 +96,13 @@ Every version stays in its own folder. What changed is in [CHANGE-CONTROL.md](CH
 
 | Version | Date | |
 |---|---|---|
+| v0.2.16 | 27 December 2026 | Referees, fouls, cards, free kicks, penalties in play, stoppage time, penalties without a target, five changes |
 | v0.2.15 | 27 December 2026 | Jolly Rimac Cup, penalties, champions, the ball in the net, new result page |
 | v0.2.14 | 27 December 2026 | First version here: Batocera and Windows, updates from inside the game |
 
 ## Not in it yet
 
-Referees on the pitch, fouls, cards, free kicks, penalties during a match, offside.
+Offside, bigger squads.
 
 ## Names and licences
 
