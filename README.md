@@ -20,12 +20,12 @@ Football Fiesta is a new game written from scratch. It is a tribute, not a copy,
 
 ## Get it
 
-Newest version: **v0.2.16** (27 December 2026)
+Newest version: **v0.2.17** (27 December 2026)
 
 | For | File |
 |---|---|
-| Batocera 44, 64-bit PC | [Football Fiesta.sh](v0.2.16/Football%20Fiesta.sh?raw=true) |
-| Windows 10 and 11, 64-bit | [Football Fiesta.exe](v0.2.16/Football%20Fiesta.exe?raw=true) |
+| Batocera 44, 64-bit PC | [Football Fiesta.sh](v0.2.17/Football%20Fiesta.sh?raw=true) |
+| Windows 10 and 11, 64-bit | [Football Fiesta.exe](v0.2.17/Football%20Fiesta.exe?raw=true) |
 
 **Batocera**
 
@@ -37,7 +37,7 @@ Newest version: **v0.2.16** (27 December 2026)
 
 1. Put `Football Fiesta.exe` into a folder of your own and start it.
 2. The first time Windows may say "Windows protected your PC", because the file is not signed: **More info**, then **Run anyway**.
-   To be sure you have the right file, compare its SHA-256 with `v0.2.16/SHA256SUMS`.
+   To be sure you have the right file, compare its SHA-256 with `v0.2.17/SHA256SUMS`.
 
 ## Buttons (by their place on the controller)
 
@@ -69,7 +69,7 @@ computer's clubs: hardly any on EASY, some on NORMAL, a lot on HARD, so rest you
 
 ## The referees
 
-One of 24 referees runs every match and is named before the kick-off. Some are strict, others are blind. **SETTINGS > Referees: OFF** and there are no fouls.
+One of 26 referees runs every match and is named before the kick-off. Some are strict, others are blind. **SETTINGS > Referees: OFF** and there are no fouls.
 
 - A slide from behind is far more often a foul. Advantage is played.
 - Yellow and red cards. Who is sent off misses the next match in the league or the cup.
@@ -77,6 +77,16 @@ One of 24 referees runs every match and is named before the kick-off. Some are s
 - A foul in the box is a penalty, seen from behind the taker.
 - Every time the referee stops the match, 20 seconds are added at the end. From the 85th minute it is shown.
 - Five changes in three stoppages; half time does not count.
+
+## Good to know
+
+- **Passes and through balls:** the longer you hold the button, the faster the ball travels. In the red zone of the bar it strays.
+- **After a shot:** pull the stick back and the ball lifts. At a free kick it goes over the wall and dips.
+- **SETTINGS > Game speed:** OFF, +10%, +20% or +30%. Only the men run faster.
+- **Crosses:** Circle from the wing; R2 + Circle high, L1 + Circle early and curled, twice low, three times along the ground. All of them also while you sprint.
+- **Batocera and Windows** play the same game with the same saves of leagues, cups and settings. On Windows they are in `%APPDATA%\Football Fiesta`.
+- Every club has 22 men, NORTHSPUR 40 in an exhibition.
+- A league or a cup of an earlier version goes on with its squads. The new men can be signed in the league.
 
 ## Updates
 
@@ -96,13 +106,14 @@ Every version stays in its own folder. What changed is in [CHANGE-CONTROL.md](CH
 
 | Version | Date | |
 |---|---|---|
+| v0.2.17 | 27 December 2026 | Bigger squads, faster passes and through balls the longer you hold, fewer goals from far out, keepers who stay in front of the goal, clear box at goal kicks, a wall that works at free kicks, every pass and cross checked on the controller, practice with kick-offs, game speed, two more referees |
 | v0.2.16 | 27 December 2026 | Referees, fouls, cards, free kicks, penalties in play, stoppage time, penalties without a target, five changes |
 | v0.2.15 | 27 December 2026 | Jolly Rimac Cup, penalties, champions, the ball in the net, new result page |
 | v0.2.14 | 27 December 2026 | First version here: Batocera and Windows, updates from inside the game |
 
 ## Not in it yet
 
-Offside, bigger squads.
+Offside.
 
 ## Names and licences
 

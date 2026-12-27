@@ -12,6 +12,7 @@ This page holds only finished files. Every version keeps its own folder; entries
 | FF-003 | 0.2.15 | 2026-12-27 | Jolly Rimac Cup for one or two players with tiredness that stays; penalties seen from behind the taker after a drawn cup match; champions with ticker tape; the ball goes into the net and the net bulges at every goal; result page with the scorers under their team, own goals marked; a keeper no longer plays the ball into his own goal. New first words on the page, by the owner | Asked for by the owner; the last one was found by a test | `update.txt` now offers 0.2.15 to the game. Settings and league are kept; the cup has a file of its own. Way back: the file in `v0.2.14` |
 | FF-004 | 0.2.15 | 2026-12-27 | The first words on the page also name the cup competitions, the league formats and the 2 player exhibition | Asked for by the owner | Text only. No game file has changed, so the version stays 0.2.15 |
 | FF-005 | 0.2.16 | 2026-12-27 | Referees with fouls, advantage, yellow and red cards, bans, free kicks, penalties in play and stoppage time, with a setting to turn them off; penalties without a target, placed or with power, fast and slow dives; the kick-off has to be passed; five changes in three stoppages; always a second keeper on the bench; best and fastest eleven; a cup has its own pitch | Asked for by the owner | `update.txt` now offers 0.2.16 to the game. Settings, league and cup are kept; saved matches of older versions do not play back. Way back: the file in `v0.2.15` |
+| FF-006 | 0.2.17 | 2026-12-27 | Bigger squads: 22 men for every club, 40 for NORTHSPUR in an exhibition, 219 new men in place of the youth players; passes and through balls go faster the longer the button is held; fewer goals from outside the box; pulling back lifts a shot higher; passes and through balls stray in the red zone of the bar; the time line after the match is smaller, the scorers bigger; at a free kick the wall stands side by side and stops the ball, and the taker can always be seen by the side that defends; the ball comes off a body at any height up to the head; pulling back lifts a free kick over the wall and it dips under the bar; every pass and cross tested on the buttons, R2 with Circle or Square works while sprinting, L1 and R2 may come a moment late, taps are easier, early crosses from deep reach a man; in practice the keeper kicks a saved ball out to the half-way line and a goal gives a new kick-off; the keeper stays in front of his line at long balls; nobody but the keeper in the box at a goal kick; setting for game speed, OFF or 10, 20, 30% faster men; two more referees; the card above the head of the referee from every side | Asked for by the owner | `update.txt` now offers 0.2.17 to the game. Settings, league and cup are kept; v0.2.16 does not read a league saved by this version, so a copy from before is kept as `career.txt.before-v0.2.17`. Saved matches of older versions do not play back. Way back: the file in `v0.2.16` |
 
 ## FF-001 tests
 
@@ -30,4 +31,12 @@ This page holds only finished files. Every version keeps its own folder; entries
 
 - The referee's time, changes, the bench, cards, bans and the recording of a match, also with checks for memory errors.
 - All tests of the version before again: cup, two players, controllers, league, practice, settings, and the update from 0.2.15.
+- Not yet done: a run on a real Windows PC (it was tried in Wine).
+
+## FF-006 tests
+
+- Passes and through balls by how long the button is held, shots by distance and how high they are lifted, long balls at the goal, goal kicks, game speed.
+- Every pass and cross by the buttons of a controller, standing, sprinting and first time; crosses against the computer's defence; corners; practice.
+- Leagues and cups written by 0.2.16 go on with the same squads.
+- All tests of the version before again, the main ones also with checks for memory errors, and the update from 0.2.16.
 - Not yet done: a run on a real Windows PC (it was tried in Wine).
