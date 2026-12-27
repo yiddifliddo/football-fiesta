@@ -20,12 +20,12 @@ Football Fiesta is a new game written from scratch. It is a tribute, not a copy,
 
 ## Get it
 
-Newest version: **v0.2.17** (27 December 2026)
+Newest version: **v0.2.18** (27 December 2026)
 
 | For | File |
 |---|---|
-| Batocera 44, 64-bit PC | [Football Fiesta.sh](v0.2.17/Football%20Fiesta.sh?raw=true) |
-| Windows 10 and 11, 64-bit | [Football Fiesta.exe](v0.2.17/Football%20Fiesta.exe?raw=true) |
+| Batocera 44, 64-bit PC | [Football Fiesta.sh](v0.2.18/Football%20Fiesta.sh?raw=true) |
+| Windows 10 and 11, 64-bit | [Football Fiesta.exe](v0.2.18/Football%20Fiesta.exe?raw=true) |
 
 **Batocera**
 
@@ -37,7 +37,7 @@ Newest version: **v0.2.17** (27 December 2026)
 
 1. Put `Football Fiesta.exe` into a folder of your own and start it.
 2. The first time Windows may say "Windows protected your PC", because the file is not signed: **More info**, then **Run anyway**.
-   To be sure you have the right file, compare its SHA-256 with `v0.2.17/SHA256SUMS`.
+   To be sure you have the right file, compare its SHA-256 with `v0.2.18/SHA256SUMS`.
 
 ## Buttons (by their place on the controller)
 
@@ -82,6 +82,7 @@ One of 26 referees runs every match and is named before the kick-off. Some are s
 
 - **Passes and through balls:** the longer you hold the button, the faster the ball travels. In the red zone of the bar it strays.
 - **After a shot:** pull the stick back and the ball lifts. At a free kick it goes over the wall and dips.
+- **SETTINGS > Offside:** ON or OFF. A yellow line shows the last defender, a red ring where the man stood. The ring under the man your pass would go to turns red while he is offside.
 - **SETTINGS > Game speed:** OFF, +10%, +20% or +30%. Only the men run faster.
 - **Crosses:** Circle from the wing; R2 + Circle high, L1 + Circle early and curled, twice low, three times along the ground. All of them also while you sprint.
 - **Batocera and Windows** play the same game with the same saves of leagues, cups and settings. On Windows they are in `%APPDATA%\Football Fiesta`.
@@ -106,6 +107,7 @@ Every version stays in its own folder. What changed is in [CHANGE-CONTROL.md](CH
 
 | Version | Date | |
 |---|---|---|
+| v0.2.18 | 27 December 2026 | Offside, with a switch in the settings |
 | v0.2.17 | 27 December 2026 | Bigger squads, faster passes and through balls the longer you hold, fewer goals from far out, keepers who stay in front of the goal, clear box at goal kicks, a wall that works at free kicks, every pass and cross checked on the controller, practice with kick-offs, game speed, two more referees |
 | v0.2.16 | 27 December 2026 | Referees, fouls, cards, free kicks, penalties in play, stoppage time, penalties without a target, five changes |
 | v0.2.15 | 27 December 2026 | Jolly Rimac Cup, penalties, champions, the ball in the net, new result page |
@@ -113,7 +115,7 @@ Every version stays in its own folder. What changed is in [CHANGE-CONTROL.md](CH
 
 ## Not in it yet
 
-Offside.
+Levels of zoom, and a muddy pitch.
 
 ## Names and licences
 

@@ -1,4 +1,4 @@
 FOOTBALL-FIESTA 1
-version 0.2.17
-batocera da5b2f9d64d4d091e92ab6fc02c6b8c8989bc207ea417b4ee0549c3bbf728ce7 3288432
-windows 503394fcff004b55dbbef4bd5e3db2305b8fb7aebfced4ca159c90e5b08ace15 4946432
+version 0.2.18
+batocera d8e61f1f8446d791b0010679abc33ffa1953e55cfd49bddac152a0fdbf9591fc 3291526
+windows ac419d96178c0bbaca94b3f1efe4e5a0e0161e20db43135afa5d64adc184b3b6 4954112
