@@ -20,12 +20,12 @@ Football Fiesta is a new game written from scratch. It is a tribute, not a copy,
 
 ## Get it
 
-Newest version: **v0.2.22** (27 December 2026)
+Newest version: **v0.2.23** (27 December 2026)
 
 | For | File |
 |---|---|
-| Batocera 44, 64-bit PC | [Football Fiesta.sh](v0.2.22/Football%20Fiesta.sh?raw=true) |
-| Windows 10 and 11, 64-bit | [Football Fiesta.exe](v0.2.22/Football%20Fiesta.exe?raw=true) |
+| Batocera 44, 64-bit PC | [Football Fiesta.sh](v0.2.23/Football%20Fiesta.sh?raw=true) |
+| Windows 10 and 11, 64-bit | [Football Fiesta.exe](v0.2.23/Football%20Fiesta.exe?raw=true) |
 
 **Batocera**
 
@@ -37,7 +37,7 @@ Newest version: **v0.2.22** (27 December 2026)
 
 1. Put `Football Fiesta.exe` into a folder of your own and start it.
 2. The first time Windows may say "Windows protected your PC", because the file is not signed: **More info**, then **Run anyway**.
-   To be sure you have the right file, compare its SHA-256 with `v0.2.22/SHA256SUMS`.
+   To be sure you have the right file, compare its SHA-256 with `v0.2.23/SHA256SUMS`.
 
 ## Buttons (by their place on the controller)
 
@@ -108,6 +108,7 @@ Every version stays in its own folder. What changed is in [CHANGE-CONTROL.md](CH
 
 | Version | Date | |
 |---|---|---|
+| v0.2.23 | 27 December 2026 | The visitors change their kit when two sides look alike; faces easier to see; the CHARACTERS page is gone |
 | v0.2.22 | 27 December 2026 | CONTROLS page tidied up: boxes line up, fewer words |
 | v0.2.21 | 27 December 2026 | Free kicks near the goal are worth something: lifted over the wall about three in ten go in |
 | v0.2.20 | 27 December 2026 | Cleverer goalkeepers on NORMAL; advertising boards of joke companies |
